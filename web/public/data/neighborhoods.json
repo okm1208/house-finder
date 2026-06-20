@@ -1,0 +1,3419 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-06-20T04:40:17+00:00",
+  "source": "mock",
+  "area_band_m2": [
+    80,
+    90
+  ],
+  "axes": [
+    "value",
+    "transit",
+    "infra"
+  ],
+  "neighborhoods": [
+    {
+      "id": "11680-96952",
+      "sido": "서울특별시",
+      "sigungu": "강남구",
+      "region": "서울 강남구",
+      "dong": "대치동",
+      "lawd_cd": "11680",
+      "centroid": {
+        "lat": 37.4994,
+        "lng": 127.0628
+      },
+      "price": {
+        "median_total_manwon": 270000,
+        "median_per_m2_manwon": 3214,
+        "n_deals": 49
+      },
+      "axes": {
+        "value": {
+          "percentile": 6.1,
+          "raw": {
+            "per_m2_manwon": 3214
+          }
+        },
+        "transit": {
+          "percentile": 95.7,
+          "raw": {
+            "nearest_subway_m": 290,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 97.6,
+          "raw": {
+            "hospital": 48,
+            "mart": 8,
+            "cafe": 140,
+            "park": 7
+          }
+        }
+      }
+    },
+    {
+      "id": "11680-84743",
+      "sido": "서울특별시",
+      "sigungu": "강남구",
+      "region": "서울 강남구",
+      "dong": "역삼동",
+      "lawd_cd": "11680",
+      "centroid": {
+        "lat": 37.5006,
+        "lng": 127.0364
+      },
+      "price": {
+        "median_total_manwon": 232000,
+        "median_per_m2_manwon": 2762,
+        "n_deals": 28
+      },
+      "axes": {
+        "value": {
+          "percentile": 14.0,
+          "raw": {
+            "per_m2_manwon": 2762
+          }
+        },
+        "transit": {
+          "percentile": 98.8,
+          "raw": {
+            "nearest_subway_m": 255,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 100.0,
+          "raw": {
+            "hospital": 47,
+            "mart": 9,
+            "cafe": 142,
+            "park": 7
+          }
+        }
+      }
+    },
+    {
+      "id": "11680-92331",
+      "sido": "서울특별시",
+      "sigungu": "강남구",
+      "region": "서울 강남구",
+      "dong": "압구정동",
+      "lawd_cd": "11680",
+      "centroid": {
+        "lat": 37.5274,
+        "lng": 127.0286
+      },
+      "price": {
+        "median_total_manwon": 385000,
+        "median_per_m2_manwon": 4583,
+        "n_deals": 21
+      },
+      "axes": {
+        "value": {
+          "percentile": 0.0,
+          "raw": {
+            "per_m2_manwon": 4583
+          }
+        },
+        "transit": {
+          "percentile": 86.0,
+          "raw": {
+            "nearest_subway_m": 318,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 93.3,
+          "raw": {
+            "hospital": 47,
+            "mart": 7,
+            "cafe": 150,
+            "park": 7
+          }
+        }
+      }
+    },
+    {
+      "id": "11680-74128",
+      "sido": "서울특별시",
+      "sigungu": "강남구",
+      "region": "서울 강남구",
+      "dong": "개포동",
+      "lawd_cd": "11680",
+      "centroid": {
+        "lat": 37.4783,
+        "lng": 127.056
+      },
+      "price": {
+        "median_total_manwon": 248000,
+        "median_per_m2_manwon": 2952,
+        "n_deals": 54
+      },
+      "axes": {
+        "value": {
+          "percentile": 11.0,
+          "raw": {
+            "per_m2_manwon": 2952
+          }
+        },
+        "transit": {
+          "percentile": 54.3,
+          "raw": {
+            "nearest_subway_m": 395,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 42.7,
+          "raw": {
+            "hospital": 45,
+            "mart": 6,
+            "cafe": 132,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "11650-75870",
+      "sido": "서울특별시",
+      "sigungu": "서초구",
+      "region": "서울 서초구",
+      "dong": "반포동",
+      "lawd_cd": "11650",
+      "centroid": {
+        "lat": 37.5039,
+        "lng": 127.011
+      },
+      "price": {
+        "median_total_manwon": 350000,
+        "median_per_m2_manwon": 4167,
+        "n_deals": 50
+      },
+      "axes": {
+        "value": {
+          "percentile": 1.2,
+          "raw": {
+            "per_m2_manwon": 4167
+          }
+        },
+        "transit": {
+          "percentile": 89.6,
+          "raw": {
+            "nearest_subway_m": 353,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 86.6,
+          "raw": {
+            "hospital": 50,
+            "mart": 7,
+            "cafe": 132,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "11650-39244",
+      "sido": "서울특별시",
+      "sigungu": "서초구",
+      "region": "서울 서초구",
+      "dong": "서초동",
+      "lawd_cd": "11650",
+      "centroid": {
+        "lat": 37.4837,
+        "lng": 127.0324
+      },
+      "price": {
+        "median_total_manwon": 238000,
+        "median_per_m2_manwon": 2833,
+        "n_deals": 48
+      },
+      "axes": {
+        "value": {
+          "percentile": 12.2,
+          "raw": {
+            "per_m2_manwon": 2833
+          }
+        },
+        "transit": {
+          "percentile": 92.7,
+          "raw": {
+            "nearest_subway_m": 228,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 93.3,
+          "raw": {
+            "hospital": 45,
+            "mart": 7,
+            "cafe": 139,
+            "park": 7
+          }
+        }
+      }
+    },
+    {
+      "id": "11650-28355",
+      "sido": "서울특별시",
+      "sigungu": "서초구",
+      "region": "서울 서초구",
+      "dong": "잠원동",
+      "lawd_cd": "11650",
+      "centroid": {
+        "lat": 37.5132,
+        "lng": 127.011
+      },
+      "price": {
+        "median_total_manwon": 300000,
+        "median_per_m2_manwon": 3571,
+        "n_deals": 9
+      },
+      "axes": {
+        "value": {
+          "percentile": 3.7,
+          "raw": {
+            "per_m2_manwon": 3571
+          }
+        },
+        "transit": {
+          "percentile": 87.8,
+          "raw": {
+            "nearest_subway_m": 324,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 73.8,
+          "raw": {
+            "hospital": 45,
+            "mart": 9,
+            "cafe": 138,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11710-31563",
+      "sido": "서울특별시",
+      "sigungu": "송파구",
+      "region": "서울 송파구",
+      "dong": "잠실동",
+      "lawd_cd": "11710",
+      "centroid": {
+        "lat": 37.511,
+        "lng": 127.083
+      },
+      "price": {
+        "median_total_manwon": 262000,
+        "median_per_m2_manwon": 3119,
+        "n_deals": 55
+      },
+      "axes": {
+        "value": {
+          "percentile": 7.3,
+          "raw": {
+            "per_m2_manwon": 3119
+          }
+        },
+        "transit": {
+          "percentile": 93.9,
+          "raw": {
+            "nearest_subway_m": 242,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 98.8,
+          "raw": {
+            "hospital": 51,
+            "mart": 7,
+            "cafe": 149,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11710-99405",
+      "sido": "서울특별시",
+      "sigungu": "송파구",
+      "region": "서울 송파구",
+      "dong": "문정동",
+      "lawd_cd": "11710",
+      "centroid": {
+        "lat": 37.486,
+        "lng": 127.122
+      },
+      "price": {
+        "median_total_manwon": 178000,
+        "median_per_m2_manwon": 2119,
+        "n_deals": 38
+      },
+      "axes": {
+        "value": {
+          "percentile": 26.8,
+          "raw": {
+            "per_m2_manwon": 2119
+          }
+        },
+        "transit": {
+          "percentile": 64.6,
+          "raw": {
+            "nearest_subway_m": 420,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 53.7,
+          "raw": {
+            "hospital": 44,
+            "mart": 6,
+            "cafe": 120,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "11710-35809",
+      "sido": "서울특별시",
+      "sigungu": "송파구",
+      "region": "서울 송파구",
+      "dong": "가락동",
+      "lawd_cd": "11710",
+      "centroid": {
+        "lat": 37.495,
+        "lng": 127.118
+      },
+      "price": {
+        "median_total_manwon": 198000,
+        "median_per_m2_manwon": 2357,
+        "n_deals": 44
+      },
+      "axes": {
+        "value": {
+          "percentile": 22.6,
+          "raw": {
+            "per_m2_manwon": 2357
+          }
+        },
+        "transit": {
+          "percentile": 74.4,
+          "raw": {
+            "nearest_subway_m": 362,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 64.6,
+          "raw": {
+            "hospital": 41,
+            "mart": 7,
+            "cafe": 114,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "11170-45255",
+      "sido": "서울특별시",
+      "sigungu": "용산구",
+      "region": "서울 용산구",
+      "dong": "이촌동",
+      "lawd_cd": "11170",
+      "centroid": {
+        "lat": 37.522,
+        "lng": 126.974
+      },
+      "price": {
+        "median_total_manwon": 258000,
+        "median_per_m2_manwon": 3071,
+        "n_deals": 54
+      },
+      "axes": {
+        "value": {
+          "percentile": 9.1,
+          "raw": {
+            "per_m2_manwon": 3071
+          }
+        },
+        "transit": {
+          "percentile": 82.3,
+          "raw": {
+            "nearest_subway_m": 312,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 64.6,
+          "raw": {
+            "hospital": 49,
+            "mart": 8,
+            "cafe": 121,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "11170-00396",
+      "sido": "서울특별시",
+      "sigungu": "용산구",
+      "region": "서울 용산구",
+      "dong": "한남동",
+      "lawd_cd": "11170",
+      "centroid": {
+        "lat": 37.534,
+        "lng": 127.002
+      },
+      "price": {
+        "median_total_manwon": 305000,
+        "median_per_m2_manwon": 3631,
+        "n_deals": 16
+      },
+      "axes": {
+        "value": {
+          "percentile": 2.4,
+          "raw": {
+            "per_m2_manwon": 3631
+          }
+        },
+        "transit": {
+          "percentile": 54.3,
+          "raw": {
+            "nearest_subway_m": 391,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 81.1,
+          "raw": {
+            "hospital": 49,
+            "mart": 8,
+            "cafe": 129,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "11200-17557",
+      "sido": "서울특별시",
+      "sigungu": "성동구",
+      "region": "서울 성동구",
+      "dong": "성수동",
+      "lawd_cd": "11200",
+      "centroid": {
+        "lat": 37.5446,
+        "lng": 127.056
+      },
+      "price": {
+        "median_total_manwon": 228000,
+        "median_per_m2_manwon": 2714,
+        "n_deals": 34
+      },
+      "axes": {
+        "value": {
+          "percentile": 15.9,
+          "raw": {
+            "per_m2_manwon": 2714
+          }
+        },
+        "transit": {
+          "percentile": 86.0,
+          "raw": {
+            "nearest_subway_m": 306,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 93.3,
+          "raw": {
+            "hospital": 50,
+            "mart": 9,
+            "cafe": 151,
+            "park": 7
+          }
+        }
+      }
+    },
+    {
+      "id": "11200-48949",
+      "sido": "서울특별시",
+      "sigungu": "성동구",
+      "region": "서울 성동구",
+      "dong": "옥수동",
+      "lawd_cd": "11200",
+      "centroid": {
+        "lat": 37.54,
+        "lng": 127.018
+      },
+      "price": {
+        "median_total_manwon": 198000,
+        "median_per_m2_manwon": 2357,
+        "n_deals": 57
+      },
+      "axes": {
+        "value": {
+          "percentile": 22.6,
+          "raw": {
+            "per_m2_manwon": 2357
+          }
+        },
+        "transit": {
+          "percentile": 79.3,
+          "raw": {
+            "nearest_subway_m": 359,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 34.1,
+          "raw": {
+            "hospital": 39,
+            "mart": 7,
+            "cafe": 112,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11215-24343",
+      "sido": "서울특별시",
+      "sigungu": "광진구",
+      "region": "서울 광진구",
+      "dong": "광장동",
+      "lawd_cd": "11215",
+      "centroid": {
+        "lat": 37.547,
+        "lng": 127.103
+      },
+      "price": {
+        "median_total_manwon": 208000,
+        "median_per_m2_manwon": 2476,
+        "n_deals": 37
+      },
+      "axes": {
+        "value": {
+          "percentile": 18.3,
+          "raw": {
+            "per_m2_manwon": 2476
+          }
+        },
+        "transit": {
+          "percentile": 43.9,
+          "raw": {
+            "nearest_subway_m": 447,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 53.7,
+          "raw": {
+            "hospital": 44,
+            "mart": 6,
+            "cafe": 128,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "11215-23271",
+      "sido": "서울특별시",
+      "sigungu": "광진구",
+      "region": "서울 광진구",
+      "dong": "자양동",
+      "lawd_cd": "11215",
+      "centroid": {
+        "lat": 37.534,
+        "lng": 127.072
+      },
+      "price": {
+        "median_total_manwon": 168000,
+        "median_per_m2_manwon": 2000,
+        "n_deals": 27
+      },
+      "axes": {
+        "value": {
+          "percentile": 31.7,
+          "raw": {
+            "per_m2_manwon": 2000
+          }
+        },
+        "transit": {
+          "percentile": 74.4,
+          "raw": {
+            "nearest_subway_m": 401,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 64.6,
+          "raw": {
+            "hospital": 44,
+            "mart": 7,
+            "cafe": 131,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "11440-53420",
+      "sido": "서울특별시",
+      "sigungu": "마포구",
+      "region": "서울 마포구",
+      "dong": "공덕동",
+      "lawd_cd": "11440",
+      "centroid": {
+        "lat": 37.544,
+        "lng": 126.951
+      },
+      "price": {
+        "median_total_manwon": 182000,
+        "median_per_m2_manwon": 2167,
+        "n_deals": 57
+      },
+      "axes": {
+        "value": {
+          "percentile": 25.6,
+          "raw": {
+            "per_m2_manwon": 2167
+          }
+        },
+        "transit": {
+          "percentile": 95.7,
+          "raw": {
+            "nearest_subway_m": 255,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 86.6,
+          "raw": {
+            "hospital": 50,
+            "mart": 7,
+            "cafe": 132,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "11440-43897",
+      "sido": "서울특별시",
+      "sigungu": "마포구",
+      "region": "서울 마포구",
+      "dong": "상암동",
+      "lawd_cd": "11440",
+      "centroid": {
+        "lat": 37.579,
+        "lng": 126.89
+      },
+      "price": {
+        "median_total_manwon": 158000,
+        "median_per_m2_manwon": 1881,
+        "n_deals": 51
+      },
+      "axes": {
+        "value": {
+          "percentile": 32.9,
+          "raw": {
+            "per_m2_manwon": 1881
+          }
+        },
+        "transit": {
+          "percentile": 36.6,
+          "raw": {
+            "nearest_subway_m": 440,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 73.8,
+          "raw": {
+            "hospital": 48,
+            "mart": 9,
+            "cafe": 129,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "11440-88196",
+      "sido": "서울특별시",
+      "sigungu": "마포구",
+      "region": "서울 마포구",
+      "dong": "망원동",
+      "lawd_cd": "11440",
+      "centroid": {
+        "lat": 37.556,
+        "lng": 126.902
+      },
+      "price": {
+        "median_total_manwon": 152000,
+        "median_per_m2_manwon": 1810,
+        "n_deals": 27
+      },
+      "axes": {
+        "value": {
+          "percentile": 34.8,
+          "raw": {
+            "per_m2_manwon": 1810
+          }
+        },
+        "transit": {
+          "percentile": 64.6,
+          "raw": {
+            "nearest_subway_m": 473,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 81.1,
+          "raw": {
+            "hospital": 46,
+            "mart": 9,
+            "cafe": 123,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11560-87129",
+      "sido": "서울특별시",
+      "sigungu": "영등포구",
+      "region": "서울 영등포구",
+      "dong": "여의도동",
+      "lawd_cd": "11560",
+      "centroid": {
+        "lat": 37.521,
+        "lng": 126.924
+      },
+      "price": {
+        "median_total_manwon": 258000,
+        "median_per_m2_manwon": 3071,
+        "n_deals": 32
+      },
+      "axes": {
+        "value": {
+          "percentile": 9.1,
+          "raw": {
+            "per_m2_manwon": 3071
+          }
+        },
+        "transit": {
+          "percentile": 100.0,
+          "raw": {
+            "nearest_subway_m": 175,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 73.8,
+          "raw": {
+            "hospital": 44,
+            "mart": 8,
+            "cafe": 125,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "11560-89075",
+      "sido": "서울특별시",
+      "sigungu": "영등포구",
+      "region": "서울 영등포구",
+      "dong": "당산동",
+      "lawd_cd": "11560",
+      "centroid": {
+        "lat": 37.534,
+        "lng": 126.9
+      },
+      "price": {
+        "median_total_manwon": 172000,
+        "median_per_m2_manwon": 2048,
+        "n_deals": 24
+      },
+      "axes": {
+        "value": {
+          "percentile": 29.3,
+          "raw": {
+            "per_m2_manwon": 2048
+          }
+        },
+        "transit": {
+          "percentile": 91.5,
+          "raw": {
+            "nearest_subway_m": 315,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 53.7,
+          "raw": {
+            "hospital": 43,
+            "mart": 8,
+            "cafe": 128,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "11470-84318",
+      "sido": "서울특별시",
+      "sigungu": "양천구",
+      "region": "서울 양천구",
+      "dong": "목동",
+      "lawd_cd": "11470",
+      "centroid": {
+        "lat": 37.526,
+        "lng": 126.866
+      },
+      "price": {
+        "median_total_manwon": 222000,
+        "median_per_m2_manwon": 2643,
+        "n_deals": 24
+      },
+      "axes": {
+        "value": {
+          "percentile": 17.1,
+          "raw": {
+            "per_m2_manwon": 2643
+          }
+        },
+        "transit": {
+          "percentile": 54.3,
+          "raw": {
+            "nearest_subway_m": 398,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 93.3,
+          "raw": {
+            "hospital": 48,
+            "mart": 8,
+            "cafe": 129,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11470-66946",
+      "sido": "서울특별시",
+      "sigungu": "양천구",
+      "region": "서울 양천구",
+      "dong": "신정동",
+      "lawd_cd": "11470",
+      "centroid": {
+        "lat": 37.517,
+        "lng": 126.856
+      },
+      "price": {
+        "median_total_manwon": 152000,
+        "median_per_m2_manwon": 1810,
+        "n_deals": 58
+      },
+      "axes": {
+        "value": {
+          "percentile": 34.8,
+          "raw": {
+            "per_m2_manwon": 1810
+          }
+        },
+        "transit": {
+          "percentile": 28.0,
+          "raw": {
+            "nearest_subway_m": 524,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 42.7,
+          "raw": {
+            "hospital": 40,
+            "mart": 8,
+            "cafe": 114,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "11590-42781",
+      "sido": "서울특별시",
+      "sigungu": "동작구",
+      "region": "서울 동작구",
+      "dong": "흑석동",
+      "lawd_cd": "11590",
+      "centroid": {
+        "lat": 37.509,
+        "lng": 126.963
+      },
+      "price": {
+        "median_total_manwon": 202000,
+        "median_per_m2_manwon": 2405,
+        "n_deals": 37
+      },
+      "axes": {
+        "value": {
+          "percentile": 19.5,
+          "raw": {
+            "per_m2_manwon": 2405
+          }
+        },
+        "transit": {
+          "percentile": 69.5,
+          "raw": {
+            "nearest_subway_m": 421,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 25.6,
+          "raw": {
+            "hospital": 42,
+            "mart": 6,
+            "cafe": 122,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "11590-02870",
+      "sido": "서울특별시",
+      "sigungu": "동작구",
+      "region": "서울 동작구",
+      "dong": "사당동",
+      "lawd_cd": "11590",
+      "centroid": {
+        "lat": 37.476,
+        "lng": 126.981
+      },
+      "price": {
+        "median_total_manwon": 150000,
+        "median_per_m2_manwon": 1786,
+        "n_deals": 59
+      },
+      "axes": {
+        "value": {
+          "percentile": 37.2,
+          "raw": {
+            "per_m2_manwon": 1786
+          }
+        },
+        "transit": {
+          "percentile": 82.3,
+          "raw": {
+            "nearest_subway_m": 354,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 53.7,
+          "raw": {
+            "hospital": 46,
+            "mart": 6,
+            "cafe": 117,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11500-29290",
+      "sido": "서울특별시",
+      "sigungu": "강서구",
+      "region": "서울 강서구",
+      "dong": "마곡동",
+      "lawd_cd": "11500",
+      "centroid": {
+        "lat": 37.56,
+        "lng": 126.827
+      },
+      "price": {
+        "median_total_manwon": 172000,
+        "median_per_m2_manwon": 2048,
+        "n_deals": 41
+      },
+      "axes": {
+        "value": {
+          "percentile": 29.3,
+          "raw": {
+            "per_m2_manwon": 2048
+          }
+        },
+        "transit": {
+          "percentile": 74.4,
+          "raw": {
+            "nearest_subway_m": 442,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 64.6,
+          "raw": {
+            "hospital": 43,
+            "mart": 6,
+            "cafe": 123,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "11500-06163",
+      "sido": "서울특별시",
+      "sigungu": "강서구",
+      "region": "서울 강서구",
+      "dong": "가양동",
+      "lawd_cd": "11500",
+      "centroid": {
+        "lat": 37.566,
+        "lng": 126.854
+      },
+      "price": {
+        "median_total_manwon": 138000,
+        "median_per_m2_manwon": 1643,
+        "n_deals": 48
+      },
+      "axes": {
+        "value": {
+          "percentile": 41.5,
+          "raw": {
+            "per_m2_manwon": 1643
+          }
+        },
+        "transit": {
+          "percentile": 54.3,
+          "raw": {
+            "nearest_subway_m": 440,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 18.9,
+          "raw": {
+            "hospital": 39,
+            "mart": 7,
+            "cafe": 125,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11740-03378",
+      "sido": "서울특별시",
+      "sigungu": "강동구",
+      "region": "서울 강동구",
+      "dong": "고덕동",
+      "lawd_cd": "11740",
+      "centroid": {
+        "lat": 37.556,
+        "lng": 127.156
+      },
+      "price": {
+        "median_total_manwon": 172000,
+        "median_per_m2_manwon": 2048,
+        "n_deals": 56
+      },
+      "axes": {
+        "value": {
+          "percentile": 29.3,
+          "raw": {
+            "per_m2_manwon": 2048
+          }
+        },
+        "transit": {
+          "percentile": 43.9,
+          "raw": {
+            "nearest_subway_m": 473,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 53.7,
+          "raw": {
+            "hospital": 45,
+            "mart": 8,
+            "cafe": 136,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11740-44919",
+      "sido": "서울특별시",
+      "sigungu": "강동구",
+      "region": "서울 강동구",
+      "dong": "명일동",
+      "lawd_cd": "11740",
+      "centroid": {
+        "lat": 37.551,
+        "lng": 127.143
+      },
+      "price": {
+        "median_total_manwon": 150000,
+        "median_per_m2_manwon": 1786,
+        "n_deals": 9
+      },
+      "axes": {
+        "value": {
+          "percentile": 37.2,
+          "raw": {
+            "per_m2_manwon": 1786
+          }
+        },
+        "transit": {
+          "percentile": 36.6,
+          "raw": {
+            "nearest_subway_m": 440,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 42.7,
+          "raw": {
+            "hospital": 42,
+            "mart": 7,
+            "cafe": 132,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "11350-13116",
+      "sido": "서울특별시",
+      "sigungu": "노원구",
+      "region": "서울 노원구",
+      "dong": "상계동",
+      "lawd_cd": "11350",
+      "centroid": {
+        "lat": 37.662,
+        "lng": 127.071
+      },
+      "price": {
+        "median_total_manwon": 94000,
+        "median_per_m2_manwon": 1119,
+        "n_deals": 27
+      },
+      "axes": {
+        "value": {
+          "percentile": 68.3,
+          "raw": {
+            "per_m2_manwon": 1119
+          }
+        },
+        "transit": {
+          "percentile": 21.3,
+          "raw": {
+            "nearest_subway_m": 566,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 12.8,
+          "raw": {
+            "hospital": 37,
+            "mart": 6,
+            "cafe": 100,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "11350-13208",
+      "sido": "서울특별시",
+      "sigungu": "노원구",
+      "region": "서울 노원구",
+      "dong": "중계동",
+      "lawd_cd": "11350",
+      "centroid": {
+        "lat": 37.644,
+        "lng": 127.076
+      },
+      "price": {
+        "median_total_manwon": 120000,
+        "median_per_m2_manwon": 1429,
+        "n_deals": 51
+      },
+      "axes": {
+        "value": {
+          "percentile": 48.2,
+          "raw": {
+            "per_m2_manwon": 1429
+          }
+        },
+        "transit": {
+          "percentile": 15.2,
+          "raw": {
+            "nearest_subway_m": 529,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 73.8,
+          "raw": {
+            "hospital": 44,
+            "mart": 9,
+            "cafe": 142,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11320-83204",
+      "sido": "서울특별시",
+      "sigungu": "도봉구",
+      "region": "서울 도봉구",
+      "dong": "창동",
+      "lawd_cd": "11320",
+      "centroid": {
+        "lat": 37.653,
+        "lng": 127.047
+      },
+      "price": {
+        "median_total_manwon": 90000,
+        "median_per_m2_manwon": 1071,
+        "n_deals": 31
+      },
+      "axes": {
+        "value": {
+          "percentile": 74.4,
+          "raw": {
+            "per_m2_manwon": 1071
+          }
+        },
+        "transit": {
+          "percentile": 32.9,
+          "raw": {
+            "nearest_subway_m": 456,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 7.9,
+          "raw": {
+            "hospital": 39,
+            "mart": 7,
+            "cafe": 113,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "11290-74787",
+      "sido": "서울특별시",
+      "sigungu": "성북구",
+      "region": "서울 성북구",
+      "dong": "길음동",
+      "lawd_cd": "11290",
+      "centroid": {
+        "lat": 37.603,
+        "lng": 127.025
+      },
+      "price": {
+        "median_total_manwon": 118000,
+        "median_per_m2_manwon": 1405,
+        "n_deals": 9
+      },
+      "axes": {
+        "value": {
+          "percentile": 50.0,
+          "raw": {
+            "per_m2_manwon": 1405
+          }
+        },
+        "transit": {
+          "percentile": 54.3,
+          "raw": {
+            "nearest_subway_m": 381,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 25.6,
+          "raw": {
+            "hospital": 44,
+            "mart": 6,
+            "cafe": 121,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "11290-70549",
+      "sido": "서울특별시",
+      "sigungu": "성북구",
+      "region": "서울 성북구",
+      "dong": "정릉동",
+      "lawd_cd": "11290",
+      "centroid": {
+        "lat": 37.608,
+        "lng": 127.013
+      },
+      "price": {
+        "median_total_manwon": 98000,
+        "median_per_m2_manwon": 1167,
+        "n_deals": 13
+      },
+      "axes": {
+        "value": {
+          "percentile": 64.6,
+          "raw": {
+            "per_m2_manwon": 1167
+          }
+        },
+        "transit": {
+          "percentile": 7.3,
+          "raw": {
+            "nearest_subway_m": 591,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 1.8,
+          "raw": {
+            "hospital": 36,
+            "mart": 6,
+            "cafe": 105,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "11230-78430",
+      "sido": "서울특별시",
+      "sigungu": "동대문구",
+      "region": "서울 동대문구",
+      "dong": "전농동",
+      "lawd_cd": "11230",
+      "centroid": {
+        "lat": 37.581,
+        "lng": 127.056
+      },
+      "price": {
+        "median_total_manwon": 122000,
+        "median_per_m2_manwon": 1452,
+        "n_deals": 10
+      },
+      "axes": {
+        "value": {
+          "percentile": 46.3,
+          "raw": {
+            "per_m2_manwon": 1452
+          }
+        },
+        "transit": {
+          "percentile": 64.6,
+          "raw": {
+            "nearest_subway_m": 433,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 34.1,
+          "raw": {
+            "hospital": 44,
+            "mart": 6,
+            "cafe": 123,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "11230-38374",
+      "sido": "서울특별시",
+      "sigungu": "동대문구",
+      "region": "서울 동대문구",
+      "dong": "답십리동",
+      "lawd_cd": "11230",
+      "centroid": {
+        "lat": 37.571,
+        "lng": 127.056
+      },
+      "price": {
+        "median_total_manwon": 130000,
+        "median_per_m2_manwon": 1548,
+        "n_deals": 59
+      },
+      "axes": {
+        "value": {
+          "percentile": 45.1,
+          "raw": {
+            "per_m2_manwon": 1548
+          }
+        },
+        "transit": {
+          "percentile": 74.4,
+          "raw": {
+            "nearest_subway_m": 347,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 42.7,
+          "raw": {
+            "hospital": 42,
+            "mart": 6,
+            "cafe": 110,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11380-82390",
+      "sido": "서울특별시",
+      "sigungu": "은평구",
+      "region": "서울 은평구",
+      "dong": "응암동",
+      "lawd_cd": "11380",
+      "centroid": {
+        "lat": 37.598,
+        "lng": 126.915
+      },
+      "price": {
+        "median_total_manwon": 102000,
+        "median_per_m2_manwon": 1214,
+        "n_deals": 29
+      },
+      "axes": {
+        "value": {
+          "percentile": 59.8,
+          "raw": {
+            "per_m2_manwon": 1214
+          }
+        },
+        "transit": {
+          "percentile": 43.9,
+          "raw": {
+            "nearest_subway_m": 413,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 12.8,
+          "raw": {
+            "hospital": 39,
+            "mart": 5,
+            "cafe": 116,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11380-89519",
+      "sido": "서울특별시",
+      "sigungu": "은평구",
+      "region": "서울 은평구",
+      "dong": "불광동",
+      "lawd_cd": "11380",
+      "centroid": {
+        "lat": 37.61,
+        "lng": 126.93
+      },
+      "price": {
+        "median_total_manwon": 106000,
+        "median_per_m2_manwon": 1262,
+        "n_deals": 15
+      },
+      "axes": {
+        "value": {
+          "percentile": 58.5,
+          "raw": {
+            "per_m2_manwon": 1262
+          }
+        },
+        "transit": {
+          "percentile": 54.3,
+          "raw": {
+            "nearest_subway_m": 400,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 18.9,
+          "raw": {
+            "hospital": 41,
+            "mart": 7,
+            "cafe": 124,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11410-57597",
+      "sido": "서울특별시",
+      "sigungu": "서대문구",
+      "region": "서울 서대문구",
+      "dong": "홍제동",
+      "lawd_cd": "11410",
+      "centroid": {
+        "lat": 37.587,
+        "lng": 126.943
+      },
+      "price": {
+        "median_total_manwon": 112000,
+        "median_per_m2_manwon": 1333,
+        "n_deals": 43
+      },
+      "axes": {
+        "value": {
+          "percentile": 53.0,
+          "raw": {
+            "per_m2_manwon": 1333
+          }
+        },
+        "transit": {
+          "percentile": 64.6,
+          "raw": {
+            "nearest_subway_m": 460,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 18.9,
+          "raw": {
+            "hospital": 44,
+            "mart": 6,
+            "cafe": 125,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "11410-90027",
+      "sido": "서울특별시",
+      "sigungu": "서대문구",
+      "region": "서울 서대문구",
+      "dong": "남가좌동",
+      "lawd_cd": "11410",
+      "centroid": {
+        "lat": 37.578,
+        "lng": 126.912
+      },
+      "price": {
+        "median_total_manwon": 110000,
+        "median_per_m2_manwon": 1310,
+        "n_deals": 27
+      },
+      "axes": {
+        "value": {
+          "percentile": 56.7,
+          "raw": {
+            "per_m2_manwon": 1310
+          }
+        },
+        "transit": {
+          "percentile": 28.0,
+          "raw": {
+            "nearest_subway_m": 453,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 12.8,
+          "raw": {
+            "hospital": 43,
+            "mart": 6,
+            "cafe": 111,
+            "park": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "11530-84592",
+      "sido": "서울특별시",
+      "sigungu": "구로구",
+      "region": "서울 구로구",
+      "dong": "신도림동",
+      "lawd_cd": "11530",
+      "centroid": {
+        "lat": 37.509,
+        "lng": 126.891
+      },
+      "price": {
+        "median_total_manwon": 142000,
+        "median_per_m2_manwon": 1690,
+        "n_deals": 30
+      },
+      "axes": {
+        "value": {
+          "percentile": 39.6,
+          "raw": {
+            "per_m2_manwon": 1690
+          }
+        },
+        "transit": {
+          "percentile": 97.6,
+          "raw": {
+            "nearest_subway_m": 267,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 53.7,
+          "raw": {
+            "hospital": 46,
+            "mart": 8,
+            "cafe": 135,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "11530-20563",
+      "sido": "서울특별시",
+      "sigungu": "구로구",
+      "region": "서울 구로구",
+      "dong": "개봉동",
+      "lawd_cd": "11530",
+      "centroid": {
+        "lat": 37.494,
+        "lng": 126.858
+      },
+      "price": {
+        "median_total_manwon": 100000,
+        "median_per_m2_manwon": 1190,
+        "n_deals": 42
+      },
+      "axes": {
+        "value": {
+          "percentile": 62.2,
+          "raw": {
+            "per_m2_manwon": 1190
+          }
+        },
+        "transit": {
+          "percentile": 43.9,
+          "raw": {
+            "nearest_subway_m": 510,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 7.9,
+          "raw": {
+            "hospital": 42,
+            "mart": 5,
+            "cafe": 96,
+            "park": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "11545-88163",
+      "sido": "서울특별시",
+      "sigungu": "금천구",
+      "region": "서울 금천구",
+      "dong": "독산동",
+      "lawd_cd": "11545",
+      "centroid": {
+        "lat": 37.466,
+        "lng": 126.896
+      },
+      "price": {
+        "median_total_manwon": 96000,
+        "median_per_m2_manwon": 1143,
+        "n_deals": 45
+      },
+      "axes": {
+        "value": {
+          "percentile": 65.9,
+          "raw": {
+            "per_m2_manwon": 1143
+          }
+        },
+        "transit": {
+          "percentile": 28.0,
+          "raw": {
+            "nearest_subway_m": 464,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 12.8,
+          "raw": {
+            "hospital": 35,
+            "mart": 7,
+            "cafe": 122,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11545-12252",
+      "sido": "서울특별시",
+      "sigungu": "금천구",
+      "region": "서울 금천구",
+      "dong": "시흥동",
+      "lawd_cd": "11545",
+      "centroid": {
+        "lat": 37.452,
+        "lng": 126.902
+      },
+      "price": {
+        "median_total_manwon": 90000,
+        "median_per_m2_manwon": 1071,
+        "n_deals": 29
+      },
+      "axes": {
+        "value": {
+          "percentile": 74.4,
+          "raw": {
+            "per_m2_manwon": 1071
+          }
+        },
+        "transit": {
+          "percentile": 10.4,
+          "raw": {
+            "nearest_subway_m": 566,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 4.9,
+          "raw": {
+            "hospital": 34,
+            "mart": 6,
+            "cafe": 94,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11620-10152",
+      "sido": "서울특별시",
+      "sigungu": "관악구",
+      "region": "서울 관악구",
+      "dong": "봉천동",
+      "lawd_cd": "11620",
+      "centroid": {
+        "lat": 37.482,
+        "lng": 126.951
+      },
+      "price": {
+        "median_total_manwon": 112000,
+        "median_per_m2_manwon": 1333,
+        "n_deals": 39
+      },
+      "axes": {
+        "value": {
+          "percentile": 53.0,
+          "raw": {
+            "per_m2_manwon": 1333
+          }
+        },
+        "transit": {
+          "percentile": 54.3,
+          "raw": {
+            "nearest_subway_m": 448,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 34.1,
+          "raw": {
+            "hospital": 41,
+            "mart": 8,
+            "cafe": 128,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "11620-45866",
+      "sido": "서울특별시",
+      "sigungu": "관악구",
+      "region": "서울 관악구",
+      "dong": "신림동",
+      "lawd_cd": "11620",
+      "centroid": {
+        "lat": 37.484,
+        "lng": 126.93
+      },
+      "price": {
+        "median_total_manwon": 100000,
+        "median_per_m2_manwon": 1190,
+        "n_deals": 15
+      },
+      "axes": {
+        "value": {
+          "percentile": 62.2,
+          "raw": {
+            "per_m2_manwon": 1190
+          }
+        },
+        "transit": {
+          "percentile": 43.9,
+          "raw": {
+            "nearest_subway_m": 404,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 25.6,
+          "raw": {
+            "hospital": 39,
+            "mart": 6,
+            "cafe": 111,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "11260-61587",
+      "sido": "서울특별시",
+      "sigungu": "중랑구",
+      "region": "서울 중랑구",
+      "dong": "면목동",
+      "lawd_cd": "11260",
+      "centroid": {
+        "lat": 37.584,
+        "lng": 127.088
+      },
+      "price": {
+        "median_total_manwon": 94000,
+        "median_per_m2_manwon": 1119,
+        "n_deals": 20
+      },
+      "axes": {
+        "value": {
+          "percentile": 68.3,
+          "raw": {
+            "per_m2_manwon": 1119
+          }
+        },
+        "transit": {
+          "percentile": 21.3,
+          "raw": {
+            "nearest_subway_m": 523,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 12.8,
+          "raw": {
+            "hospital": 36,
+            "mart": 6,
+            "cafe": 103,
+            "park": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "11305-71726",
+      "sido": "서울특별시",
+      "sigungu": "강북구",
+      "region": "서울 강북구",
+      "dong": "미아동",
+      "lawd_cd": "11305",
+      "centroid": {
+        "lat": 37.626,
+        "lng": 127.026
+      },
+      "price": {
+        "median_total_manwon": 90000,
+        "median_per_m2_manwon": 1071,
+        "n_deals": 43
+      },
+      "axes": {
+        "value": {
+          "percentile": 74.4,
+          "raw": {
+            "per_m2_manwon": 1071
+          }
+        },
+        "transit": {
+          "percentile": 28.0,
+          "raw": {
+            "nearest_subway_m": 508,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 4.9,
+          "raw": {
+            "hospital": 35,
+            "mart": 5,
+            "cafe": 116,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "41135-07973",
+      "sido": "경기도",
+      "sigungu": "성남시 분당구",
+      "region": "성남시 분당구",
+      "dong": "정자동",
+      "lawd_cd": "41135",
+      "centroid": {
+        "lat": 37.366,
+        "lng": 127.108
+      },
+      "price": {
+        "median_total_manwon": 200000,
+        "median_per_m2_manwon": 2381,
+        "n_deals": 50
+      },
+      "axes": {
+        "value": {
+          "percentile": 20.7,
+          "raw": {
+            "per_m2_manwon": 2381
+          }
+        },
+        "transit": {
+          "percentile": 74.4,
+          "raw": {
+            "nearest_subway_m": 402,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 93.3,
+          "raw": {
+            "hospital": 52,
+            "mart": 8,
+            "cafe": 131,
+            "park": 7
+          }
+        }
+      }
+    },
+    {
+      "id": "41135-25996",
+      "sido": "경기도",
+      "sigungu": "성남시 분당구",
+      "region": "성남시 분당구",
+      "dong": "서현동",
+      "lawd_cd": "41135",
+      "centroid": {
+        "lat": 37.385,
+        "lng": 127.123
+      },
+      "price": {
+        "median_total_manwon": 192000,
+        "median_per_m2_manwon": 2286,
+        "n_deals": 39
+      },
+      "axes": {
+        "value": {
+          "percentile": 24.4,
+          "raw": {
+            "per_m2_manwon": 2286
+          }
+        },
+        "transit": {
+          "percentile": 82.3,
+          "raw": {
+            "nearest_subway_m": 345,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 86.6,
+          "raw": {
+            "hospital": 45,
+            "mart": 9,
+            "cafe": 129,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "41135-54392",
+      "sido": "경기도",
+      "sigungu": "성남시 분당구",
+      "region": "성남시 분당구",
+      "dong": "백현동",
+      "lawd_cd": "41135",
+      "centroid": {
+        "lat": 37.392,
+        "lng": 127.111
+      },
+      "price": {
+        "median_total_manwon": 285000,
+        "median_per_m2_manwon": 3393,
+        "n_deals": 34
+      },
+      "axes": {
+        "value": {
+          "percentile": 4.9,
+          "raw": {
+            "per_m2_manwon": 3393
+          }
+        },
+        "transit": {
+          "percentile": 64.6,
+          "raw": {
+            "nearest_subway_m": 360,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 81.1,
+          "raw": {
+            "hospital": 47,
+            "mart": 9,
+            "cafe": 121,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "41117-11157",
+      "sido": "경기도",
+      "sigungu": "수원시 영통구",
+      "region": "수원시 영통구",
+      "dong": "매탄동",
+      "lawd_cd": "41117",
+      "centroid": {
+        "lat": 37.258,
+        "lng": 127.042
+      },
+      "price": {
+        "median_total_manwon": 76000,
+        "median_per_m2_manwon": 905,
+        "n_deals": 47
+      },
+      "axes": {
+        "value": {
+          "percentile": 86.0,
+          "raw": {
+            "per_m2_manwon": 905
+          }
+        },
+        "transit": {
+          "percentile": 15.2,
+          "raw": {
+            "nearest_subway_m": 547,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 53.7,
+          "raw": {
+            "hospital": 43,
+            "mart": 7,
+            "cafe": 133,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "41117-42469",
+      "sido": "경기도",
+      "sigungu": "수원시 영통구",
+      "region": "수원시 영통구",
+      "dong": "이의동",
+      "lawd_cd": "41117",
+      "centroid": {
+        "lat": 37.287,
+        "lng": 127.056
+      },
+      "price": {
+        "median_total_manwon": 132000,
+        "median_per_m2_manwon": 1571,
+        "n_deals": 49
+      },
+      "axes": {
+        "value": {
+          "percentile": 43.3,
+          "raw": {
+            "per_m2_manwon": 1571
+          }
+        },
+        "transit": {
+          "percentile": 28.0,
+          "raw": {
+            "nearest_subway_m": 533,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 86.6,
+          "raw": {
+            "hospital": 47,
+            "mart": 7,
+            "cafe": 143,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "41173-65437",
+      "sido": "경기도",
+      "sigungu": "안양시 동안구",
+      "region": "안양시 동안구",
+      "dong": "평촌동",
+      "lawd_cd": "41173",
+      "centroid": {
+        "lat": 37.392,
+        "lng": 126.956
+      },
+      "price": {
+        "median_total_manwon": 132000,
+        "median_per_m2_manwon": 1571,
+        "n_deals": 50
+      },
+      "axes": {
+        "value": {
+          "percentile": 43.3,
+          "raw": {
+            "per_m2_manwon": 1571
+          }
+        },
+        "transit": {
+          "percentile": 64.6,
+          "raw": {
+            "nearest_subway_m": 452,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 86.6,
+          "raw": {
+            "hospital": 51,
+            "mart": 8,
+            "cafe": 137,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "41465-74850",
+      "sido": "경기도",
+      "sigungu": "용인시 수지구",
+      "region": "용인시 수지구",
+      "dong": "죽전동",
+      "lawd_cd": "41465",
+      "centroid": {
+        "lat": 37.325,
+        "lng": 127.107
+      },
+      "price": {
+        "median_total_manwon": 112000,
+        "median_per_m2_manwon": 1333,
+        "n_deals": 13
+      },
+      "axes": {
+        "value": {
+          "percentile": 53.0,
+          "raw": {
+            "per_m2_manwon": 1333
+          }
+        },
+        "transit": {
+          "percentile": 15.2,
+          "raw": {
+            "nearest_subway_m": 547,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 53.7,
+          "raw": {
+            "hospital": 46,
+            "mart": 7,
+            "cafe": 124,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "41465-21687",
+      "sido": "경기도",
+      "sigungu": "용인시 수지구",
+      "region": "용인시 수지구",
+      "dong": "동천동",
+      "lawd_cd": "41465",
+      "centroid": {
+        "lat": 37.338,
+        "lng": 127.095
+      },
+      "price": {
+        "median_total_manwon": 120000,
+        "median_per_m2_manwon": 1429,
+        "n_deals": 52
+      },
+      "axes": {
+        "value": {
+          "percentile": 48.2,
+          "raw": {
+            "per_m2_manwon": 1429
+          }
+        },
+        "transit": {
+          "percentile": 10.4,
+          "raw": {
+            "nearest_subway_m": 557,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 34.1,
+          "raw": {
+            "hospital": 42,
+            "mart": 6,
+            "cafe": 107,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "41285-42985",
+      "sido": "경기도",
+      "sigungu": "고양시 일산동구",
+      "region": "고양시 일산동구",
+      "dong": "백석동",
+      "lawd_cd": "41285",
+      "centroid": {
+        "lat": 37.643,
+        "lng": 126.788
+      },
+      "price": {
+        "median_total_manwon": 90000,
+        "median_per_m2_manwon": 1071,
+        "n_deals": 22
+      },
+      "axes": {
+        "value": {
+          "percentile": 74.4,
+          "raw": {
+            "per_m2_manwon": 1071
+          }
+        },
+        "transit": {
+          "percentile": 36.6,
+          "raw": {
+            "nearest_subway_m": 541,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 53.7,
+          "raw": {
+            "hospital": 40,
+            "mart": 8,
+            "cafe": 116,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "41285-95862",
+      "sido": "경기도",
+      "sigungu": "고양시 일산동구",
+      "region": "고양시 일산동구",
+      "dong": "마두동",
+      "lawd_cd": "41285",
+      "centroid": {
+        "lat": 37.651,
+        "lng": 126.777
+      },
+      "price": {
+        "median_total_manwon": 100000,
+        "median_per_m2_manwon": 1190,
+        "n_deals": 31
+      },
+      "axes": {
+        "value": {
+          "percentile": 62.2,
+          "raw": {
+            "per_m2_manwon": 1190
+          }
+        },
+        "transit": {
+          "percentile": 43.9,
+          "raw": {
+            "nearest_subway_m": 413,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 73.8,
+          "raw": {
+            "hospital": 43,
+            "mart": 8,
+            "cafe": 120,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "41210-84163",
+      "sido": "경기도",
+      "sigungu": "광명시",
+      "region": "광명시",
+      "dong": "철산동",
+      "lawd_cd": "41210",
+      "centroid": {
+        "lat": 37.476,
+        "lng": 126.866
+      },
+      "price": {
+        "median_total_manwon": 142000,
+        "median_per_m2_manwon": 1690,
+        "n_deals": 17
+      },
+      "axes": {
+        "value": {
+          "percentile": 39.6,
+          "raw": {
+            "per_m2_manwon": 1690
+          }
+        },
+        "transit": {
+          "percentile": 82.3,
+          "raw": {
+            "nearest_subway_m": 363,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 64.6,
+          "raw": {
+            "hospital": 41,
+            "mart": 8,
+            "cafe": 129,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "41210-24991",
+      "sido": "경기도",
+      "sigungu": "광명시",
+      "region": "광명시",
+      "dong": "하안동",
+      "lawd_cd": "41210",
+      "centroid": {
+        "lat": 37.477,
+        "lng": 126.883
+      },
+      "price": {
+        "median_total_manwon": 110000,
+        "median_per_m2_manwon": 1310,
+        "n_deals": 14
+      },
+      "axes": {
+        "value": {
+          "percentile": 56.7,
+          "raw": {
+            "per_m2_manwon": 1310
+          }
+        },
+        "transit": {
+          "percentile": 43.9,
+          "raw": {
+            "nearest_subway_m": 410,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 42.7,
+          "raw": {
+            "hospital": 41,
+            "mart": 8,
+            "cafe": 111,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "41290-02706",
+      "sido": "경기도",
+      "sigungu": "과천시",
+      "region": "과천시",
+      "dong": "별양동",
+      "lawd_cd": "41290",
+      "centroid": {
+        "lat": 37.429,
+        "lng": 126.995
+      },
+      "price": {
+        "median_total_manwon": 232000,
+        "median_per_m2_manwon": 2762,
+        "n_deals": 51
+      },
+      "axes": {
+        "value": {
+          "percentile": 14.0,
+          "raw": {
+            "per_m2_manwon": 2762
+          }
+        },
+        "transit": {
+          "percentile": 54.3,
+          "raw": {
+            "nearest_subway_m": 460,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 73.8,
+          "raw": {
+            "hospital": 50,
+            "mart": 8,
+            "cafe": 134,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "41192-13941",
+      "sido": "경기도",
+      "sigungu": "부천시 원미구",
+      "region": "부천시 원미구",
+      "dong": "중동",
+      "lawd_cd": "41192",
+      "centroid": {
+        "lat": 37.504,
+        "lng": 126.76
+      },
+      "price": {
+        "median_total_manwon": 92000,
+        "median_per_m2_manwon": 1095,
+        "n_deals": 10
+      },
+      "axes": {
+        "value": {
+          "percentile": 70.7,
+          "raw": {
+            "per_m2_manwon": 1095
+          }
+        },
+        "transit": {
+          "percentile": 74.4,
+          "raw": {
+            "nearest_subway_m": 399,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 73.8,
+          "raw": {
+            "hospital": 45,
+            "mart": 9,
+            "cafe": 142,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "41273-99364",
+      "sido": "경기도",
+      "sigungu": "안산시 단원구",
+      "region": "안산시 단원구",
+      "dong": "고잔동",
+      "lawd_cd": "41273",
+      "centroid": {
+        "lat": 37.316,
+        "lng": 126.829
+      },
+      "price": {
+        "median_total_manwon": 80000,
+        "median_per_m2_manwon": 952,
+        "n_deals": 25
+      },
+      "axes": {
+        "value": {
+          "percentile": 82.3,
+          "raw": {
+            "per_m2_manwon": 952
+          }
+        },
+        "transit": {
+          "percentile": 54.3,
+          "raw": {
+            "nearest_subway_m": 443,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 42.7,
+          "raw": {
+            "hospital": 42,
+            "mart": 7,
+            "cafe": 113,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "41570-41239",
+      "sido": "경기도",
+      "sigungu": "김포시",
+      "region": "김포시",
+      "dong": "장기동",
+      "lawd_cd": "41570",
+      "centroid": {
+        "lat": 37.644,
+        "lng": 126.668
+      },
+      "price": {
+        "median_total_manwon": 72000,
+        "median_per_m2_manwon": 857,
+        "n_deals": 20
+      },
+      "axes": {
+        "value": {
+          "percentile": 87.8,
+          "raw": {
+            "per_m2_manwon": 857
+          }
+        },
+        "transit": {
+          "percentile": 7.3,
+          "raw": {
+            "nearest_subway_m": 559,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 34.1,
+          "raw": {
+            "hospital": 46,
+            "mart": 8,
+            "cafe": 127,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "41590-46792",
+      "sido": "경기도",
+      "sigungu": "화성시",
+      "region": "화성시",
+      "dong": "반송동",
+      "lawd_cd": "41590",
+      "centroid": {
+        "lat": 37.201,
+        "lng": 127.098
+      },
+      "price": {
+        "median_total_manwon": 82000,
+        "median_per_m2_manwon": 976,
+        "n_deals": 9
+      },
+      "axes": {
+        "value": {
+          "percentile": 79.9,
+          "raw": {
+            "per_m2_manwon": 976
+          }
+        },
+        "transit": {
+          "percentile": 28.0,
+          "raw": {
+            "nearest_subway_m": 567,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 81.1,
+          "raw": {
+            "hospital": 51,
+            "mart": 7,
+            "cafe": 141,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "41360-01277",
+      "sido": "경기도",
+      "sigungu": "남양주시",
+      "region": "남양주시",
+      "dong": "다산동",
+      "lawd_cd": "41360",
+      "centroid": {
+        "lat": 37.608,
+        "lng": 127.156
+      },
+      "price": {
+        "median_total_manwon": 90000,
+        "median_per_m2_manwon": 1071,
+        "n_deals": 58
+      },
+      "axes": {
+        "value": {
+          "percentile": 74.4,
+          "raw": {
+            "per_m2_manwon": 1071
+          }
+        },
+        "transit": {
+          "percentile": 36.6,
+          "raw": {
+            "nearest_subway_m": 502,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 53.7,
+          "raw": {
+            "hospital": 44,
+            "mart": 6,
+            "cafe": 129,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "41150-26957",
+      "sido": "경기도",
+      "sigungu": "의정부시",
+      "region": "의정부시",
+      "dong": "민락동",
+      "lawd_cd": "41150",
+      "centroid": {
+        "lat": 37.748,
+        "lng": 127.093
+      },
+      "price": {
+        "median_total_manwon": 76000,
+        "median_per_m2_manwon": 905,
+        "n_deals": 30
+      },
+      "axes": {
+        "value": {
+          "percentile": 86.0,
+          "raw": {
+            "per_m2_manwon": 905
+          }
+        },
+        "transit": {
+          "percentile": 15.2,
+          "raw": {
+            "nearest_subway_m": 553,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 42.7,
+          "raw": {
+            "hospital": 43,
+            "mart": 7,
+            "cafe": 121,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "28185-31381",
+      "sido": "인천광역시",
+      "sigungu": "연수구",
+      "region": "인천 연수구",
+      "dong": "송도동",
+      "lawd_cd": "28185",
+      "centroid": {
+        "lat": 37.387,
+        "lng": 126.639
+      },
+      "price": {
+        "median_total_manwon": 112000,
+        "median_per_m2_manwon": 1333,
+        "n_deals": 44
+      },
+      "axes": {
+        "value": {
+          "percentile": 53.0,
+          "raw": {
+            "per_m2_manwon": 1333
+          }
+        },
+        "transit": {
+          "percentile": 21.3,
+          "raw": {
+            "nearest_subway_m": 518,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 93.3,
+          "raw": {
+            "hospital": 47,
+            "mart": 7,
+            "cafe": 140,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "28185-38995",
+      "sido": "인천광역시",
+      "sigungu": "연수구",
+      "region": "인천 연수구",
+      "dong": "연수동",
+      "lawd_cd": "28185",
+      "centroid": {
+        "lat": 37.409,
+        "lng": 126.678
+      },
+      "price": {
+        "median_total_manwon": 80000,
+        "median_per_m2_manwon": 952,
+        "n_deals": 18
+      },
+      "axes": {
+        "value": {
+          "percentile": 82.3,
+          "raw": {
+            "per_m2_manwon": 952
+          }
+        },
+        "transit": {
+          "percentile": 28.0,
+          "raw": {
+            "nearest_subway_m": 572,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 34.1,
+          "raw": {
+            "hospital": 45,
+            "mart": 8,
+            "cafe": 110,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "28200-69500",
+      "sido": "인천광역시",
+      "sigungu": "남동구",
+      "region": "인천 남동구",
+      "dong": "구월동",
+      "lawd_cd": "28200",
+      "centroid": {
+        "lat": 37.448,
+        "lng": 126.706
+      },
+      "price": {
+        "median_total_manwon": 78000,
+        "median_per_m2_manwon": 929,
+        "n_deals": 11
+      },
+      "axes": {
+        "value": {
+          "percentile": 84.1,
+          "raw": {
+            "per_m2_manwon": 929
+          }
+        },
+        "transit": {
+          "percentile": 64.6,
+          "raw": {
+            "nearest_subway_m": 460,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 73.8,
+          "raw": {
+            "hospital": 49,
+            "mart": 9,
+            "cafe": 130,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "28200-96974",
+      "sido": "인천광역시",
+      "sigungu": "남동구",
+      "region": "인천 남동구",
+      "dong": "논현동",
+      "lawd_cd": "28200",
+      "centroid": {
+        "lat": 37.399,
+        "lng": 126.734
+      },
+      "price": {
+        "median_total_manwon": 82000,
+        "median_per_m2_manwon": 976,
+        "n_deals": 13
+      },
+      "axes": {
+        "value": {
+          "percentile": 79.9,
+          "raw": {
+            "per_m2_manwon": 976
+          }
+        },
+        "transit": {
+          "percentile": 36.6,
+          "raw": {
+            "nearest_subway_m": 452,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 53.7,
+          "raw": {
+            "hospital": 41,
+            "mart": 6,
+            "cafe": 132,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "28237-19757",
+      "sido": "인천광역시",
+      "sigungu": "부평구",
+      "region": "인천 부평구",
+      "dong": "부평동",
+      "lawd_cd": "28237",
+      "centroid": {
+        "lat": 37.493,
+        "lng": 126.723
+      },
+      "price": {
+        "median_total_manwon": 84000,
+        "median_per_m2_manwon": 1000,
+        "n_deals": 14
+      },
+      "axes": {
+        "value": {
+          "percentile": 78.0,
+          "raw": {
+            "per_m2_manwon": 1000
+          }
+        },
+        "transit": {
+          "percentile": 89.6,
+          "raw": {
+            "nearest_subway_m": 313,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 64.6,
+          "raw": {
+            "hospital": 41,
+            "mart": 6,
+            "cafe": 134,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "28260-41849",
+      "sido": "인천광역시",
+      "sigungu": "서구",
+      "region": "인천 서구",
+      "dong": "청라동",
+      "lawd_cd": "28260",
+      "centroid": {
+        "lat": 37.534,
+        "lng": 126.64
+      },
+      "price": {
+        "median_total_manwon": 94000,
+        "median_per_m2_manwon": 1119,
+        "n_deals": 22
+      },
+      "axes": {
+        "value": {
+          "percentile": 68.3,
+          "raw": {
+            "per_m2_manwon": 1119
+          }
+        },
+        "transit": {
+          "percentile": 15.2,
+          "raw": {
+            "nearest_subway_m": 540,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 64.6,
+          "raw": {
+            "hospital": 41,
+            "mart": 7,
+            "cafe": 118,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "28177-14951",
+      "sido": "인천광역시",
+      "sigungu": "미추홀구",
+      "region": "인천 미추홀구",
+      "dong": "주안동",
+      "lawd_cd": "28177",
+      "centroid": {
+        "lat": 37.464,
+        "lng": 126.681
+      },
+      "price": {
+        "median_total_manwon": 66000,
+        "median_per_m2_manwon": 786,
+        "n_deals": 40
+      },
+      "axes": {
+        "value": {
+          "percentile": 89.0,
+          "raw": {
+            "per_m2_manwon": 786
+          }
+        },
+        "transit": {
+          "percentile": 74.4,
+          "raw": {
+            "nearest_subway_m": 361,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 34.1,
+          "raw": {
+            "hospital": 39,
+            "mart": 6,
+            "cafe": 114,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "28245-32030",
+      "sido": "인천광역시",
+      "sigungu": "계양구",
+      "region": "인천 계양구",
+      "dong": "작전동",
+      "lawd_cd": "28245",
+      "centroid": {
+        "lat": 37.527,
+        "lng": 126.733
+      },
+      "price": {
+        "median_total_manwon": 52000,
+        "median_per_m2_manwon": 619,
+        "n_deals": 57
+      },
+      "axes": {
+        "value": {
+          "percentile": 90.2,
+          "raw": {
+            "per_m2_manwon": 619
+          }
+        },
+        "transit": {
+          "percentile": 54.3,
+          "raw": {
+            "nearest_subway_m": 410,
+            "lines_within_1km": 5
+          }
+        },
+        "infra": {
+          "percentile": 25.6,
+          "raw": {
+            "hospital": 43,
+            "mart": 6,
+            "cafe": 110,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "41220-15347",
+      "sido": "경기도",
+      "sigungu": "평택시",
+      "region": "평택시",
+      "dong": "비전동",
+      "lawd_cd": "41220",
+      "centroid": {
+        "lat": 37.005,
+        "lng": 127.089
+      },
+      "price": {
+        "median_total_manwon": 46000,
+        "median_per_m2_manwon": 548,
+        "n_deals": 57
+      },
+      "axes": {
+        "value": {
+          "percentile": 94.5,
+          "raw": {
+            "per_m2_manwon": 548
+          }
+        },
+        "transit": {
+          "percentile": 4.9,
+          "raw": {
+            "nearest_subway_m": 670,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 25.6,
+          "raw": {
+            "hospital": 45,
+            "mart": 8,
+            "cafe": 126,
+            "park": 5
+          }
+        }
+      }
+    },
+    {
+      "id": "41250-29847",
+      "sido": "경기도",
+      "sigungu": "동두천시",
+      "region": "동두천시",
+      "dong": "생연동",
+      "lawd_cd": "41250",
+      "centroid": {
+        "lat": 37.903,
+        "lng": 127.06
+      },
+      "price": {
+        "median_total_manwon": 30000,
+        "median_per_m2_manwon": 357,
+        "n_deals": 54
+      },
+      "axes": {
+        "value": {
+          "percentile": 100.0,
+          "raw": {
+            "per_m2_manwon": 357
+          }
+        },
+        "transit": {
+          "percentile": 2.4,
+          "raw": {
+            "nearest_subway_m": 763,
+            "lines_within_1km": 2
+          }
+        },
+        "infra": {
+          "percentile": 0.0,
+          "raw": {
+            "hospital": 39,
+            "mart": 7,
+            "cafe": 102,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "41630-44026",
+      "sido": "경기도",
+      "sigungu": "양주시",
+      "region": "양주시",
+      "dong": "옥정동",
+      "lawd_cd": "41630",
+      "centroid": {
+        "lat": 37.833,
+        "lng": 127.084
+      },
+      "price": {
+        "median_total_manwon": 42000,
+        "median_per_m2_manwon": 500,
+        "n_deals": 48
+      },
+      "axes": {
+        "value": {
+          "percentile": 97.0,
+          "raw": {
+            "per_m2_manwon": 500
+          }
+        },
+        "transit": {
+          "percentile": 3.7,
+          "raw": {
+            "nearest_subway_m": 730,
+            "lines_within_1km": 4
+          }
+        },
+        "infra": {
+          "percentile": 18.9,
+          "raw": {
+            "hospital": 36,
+            "mart": 8,
+            "cafe": 116,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "41550-53841",
+      "sido": "경기도",
+      "sigungu": "안성시",
+      "region": "안성시",
+      "dong": "당왕동",
+      "lawd_cd": "41550",
+      "centroid": {
+        "lat": 37.013,
+        "lng": 127.27
+      },
+      "price": {
+        "median_total_manwon": 38000,
+        "median_per_m2_manwon": 452,
+        "n_deals": 8
+      },
+      "axes": {
+        "value": {
+          "percentile": 98.8,
+          "raw": {
+            "per_m2_manwon": 452
+          }
+        },
+        "transit": {
+          "percentile": 1.2,
+          "raw": {
+            "nearest_subway_m": 776,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 1.8,
+          "raw": {
+            "hospital": 36,
+            "mart": 5,
+            "cafe": 110,
+            "park": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "41390-95969",
+      "sido": "경기도",
+      "sigungu": "시흥시",
+      "region": "시흥시",
+      "dong": "정왕동",
+      "lawd_cd": "41390",
+      "centroid": {
+        "lat": 37.346,
+        "lng": 126.742
+      },
+      "price": {
+        "median_total_manwon": 46000,
+        "median_per_m2_manwon": 548,
+        "n_deals": 13
+      },
+      "axes": {
+        "value": {
+          "percentile": 94.5,
+          "raw": {
+            "per_m2_manwon": 548
+          }
+        },
+        "transit": {
+          "percentile": 7.3,
+          "raw": {
+            "nearest_subway_m": 631,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 25.6,
+          "raw": {
+            "hospital": 38,
+            "mart": 8,
+            "cafe": 112,
+            "park": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "41271-24324",
+      "sido": "경기도",
+      "sigungu": "안산시 상록구",
+      "region": "안산시 상록구",
+      "dong": "본오동",
+      "lawd_cd": "41271",
+      "centroid": {
+        "lat": 37.298,
+        "lng": 126.857
+      },
+      "price": {
+        "median_total_manwon": 50000,
+        "median_per_m2_manwon": 595,
+        "n_deals": 19
+      },
+      "axes": {
+        "value": {
+          "percentile": 92.1,
+          "raw": {
+            "per_m2_manwon": 595
+          }
+        },
+        "transit": {
+          "percentile": 15.2,
+          "raw": {
+            "nearest_subway_m": 546,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 25.6,
+          "raw": {
+            "hospital": 38,
+            "mart": 8,
+            "cafe": 111,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "41150-94173",
+      "sido": "경기도",
+      "sigungu": "의정부시",
+      "region": "의정부시",
+      "dong": "호원동",
+      "lawd_cd": "41150",
+      "centroid": {
+        "lat": 37.726,
+        "lng": 127.045
+      },
+      "price": {
+        "median_total_manwon": 50000,
+        "median_per_m2_manwon": 595,
+        "n_deals": 19
+      },
+      "axes": {
+        "value": {
+          "percentile": 92.1,
+          "raw": {
+            "per_m2_manwon": 595
+          }
+        },
+        "transit": {
+          "percentile": 21.3,
+          "raw": {
+            "nearest_subway_m": 582,
+            "lines_within_1km": 3
+          }
+        },
+        "infra": {
+          "percentile": 12.8,
+          "raw": {
+            "hospital": 38,
+            "mart": 5,
+            "cafe": 105,
+            "park": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "41590-43780",
+      "sido": "경기도",
+      "sigungu": "화성시",
+      "region": "화성시",
+      "dong": "향남읍",
+      "lawd_cd": "41590",
+      "centroid": {
+        "lat": 37.133,
+        "lng": 126.92
+      },
+      "price": {
+        "median_total_manwon": 42000,
+        "median_per_m2_manwon": 500,
+        "n_deals": 41
+      },
+      "axes": {
+        "value": {
+          "percentile": 97.0,
+          "raw": {
+            "per_m2_manwon": 500
+          }
+        },
+        "transit": {
+          "percentile": 0.0,
+          "raw": {
+            "nearest_subway_m": 839,
+            "lines_within_1km": 2
+          }
+        },
+        "infra": {
+          "percentile": 4.9,
+          "raw": {
+            "hospital": 37,
+            "mart": 6,
+            "cafe": 98,
+            "park": 5
+          }
+        }
+      }
+    }
+  ]
+}

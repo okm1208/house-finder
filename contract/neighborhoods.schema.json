@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "House Finder — Processed Neighborhood Snapshot",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "source", "axes", "neighborhoods"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "source": { "type": "string", "enum": ["mock", "molit+kakao"] },
+    "area_band_m2": {
+      "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2
+    },
+    "axes": {
+      "type": "array", "items": { "type": "string", "enum": ["value", "transit", "infra"] }
+    },
+    "neighborhoods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "sido", "sigungu", "region", "dong", "lawd_cd", "centroid", "price", "axes"],
+        "properties": {
+          "id": { "type": "string" },
+          "sido": { "type": "string" },
+          "sigungu": { "type": "string" },
+          "region": { "type": "string" },
+          "dong": { "type": "string" },
+          "lawd_cd": { "type": "string" },
+          "centroid": {
+            "type": "object",
+            "required": ["lat", "lng"],
+            "properties": {
+              "lat": { "type": "number" },
+              "lng": { "type": "number" }
+            }
+          },
+          "price": {
+            "type": "object",
+            "required": ["median_total_manwon", "median_per_m2_manwon", "n_deals"],
+            "properties": {
+              "median_total_manwon": { "type": "integer" },
+              "median_per_m2_manwon": { "type": "integer" },
+              "n_deals": { "type": "integer" }
+            }
+          },
+          "axes": {
+            "type": "object",
+            "required": ["value", "transit", "infra"],
+            "properties": {
+              "value": { "$ref": "#/$defs/axis" },
+              "transit": { "$ref": "#/$defs/axis" },
+              "infra": { "$ref": "#/$defs/axis" }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "axis": {
+      "type": "object",
+      "required": ["percentile", "raw"],
+      "properties": {
+        "percentile": { "type": "number", "minimum": 0, "maximum": 100 },
+        "raw": { "type": "object" }
+      }
+    }
+  }
+}

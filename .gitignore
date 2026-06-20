@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# secrets
+.env
+*.key
+
+# data artifacts (재현 가능하므로 커밋 제외)
+poc/data/
+*.parquet
+*.csv
+!poc/sample/*.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.ipynb_checkpoints
