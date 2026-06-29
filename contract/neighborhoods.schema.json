@@ -11,7 +11,7 @@
       "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2
     },
     "axes": {
-      "type": "array", "items": { "type": "string", "enum": ["value", "transit", "infra"] }
+      "type": "array", "items": { "type": "string", "enum": ["value", "transit", "infra", "edu"] }
     },
     "neighborhoods": {
       "type": "array",
@@ -48,7 +48,26 @@
             "properties": {
               "value": { "$ref": "#/$defs/axis" },
               "transit": { "$ref": "#/$defs/axis" },
-              "infra": { "$ref": "#/$defs/axis" }
+              "infra": { "$ref": "#/$defs/axis" },
+              "edu": { "$ref": "#/$defs/axis" }
+            }
+          },
+          "complexes": {
+            "type": "array",
+            "description": "동네 내 단지 + 최근 실거래(84㎡대). 선택 항목.",
+            "items": { "$ref": "#/$defs/complex" }
+          },
+          "trend": {
+            "description": "시세 추이(상승률·전고점·거래량·시계열). 선택 항목, null 가능.",
+            "type": ["object", "null"],
+            "properties": {
+              "growth_1y": { "type": ["number", "null"] },
+              "growth_3y": { "type": ["number", "null"] },
+              "growth_5y": { "type": ["number", "null"] },
+              "peak_ratio": { "type": "number" },
+              "series": { "type": "array", "items": { "type": "number" } },
+              "vol_recent": { "type": "integer" },
+              "vol_prev": { "type": "integer" }
             }
           }
         }
@@ -62,6 +81,28 @@
       "properties": {
         "percentile": { "type": "number", "minimum": 0, "maximum": 100 },
         "raw": { "type": "object" }
+      }
+    },
+    "complex": {
+      "type": "object",
+      "required": ["name", "n_deals", "median_manwon", "recent"],
+      "properties": {
+        "name": { "type": "string" },
+        "n_deals": { "type": "integer" },
+        "median_manwon": { "type": "integer" },
+        "recent": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["ym", "area_m2", "price_manwon"],
+            "properties": {
+              "ym": { "type": "string" },
+              "area_m2": { "type": "number" },
+              "price_manwon": { "type": "integer" },
+              "floor": { "type": ["integer", "null"] }
+            }
+          }
+        }
       }
     }
   }

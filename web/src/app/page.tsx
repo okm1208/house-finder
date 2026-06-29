@@ -33,7 +33,7 @@ export default async function Home() {
       <Explorer snapshot={snapshot} />
 
       <footer className="mt-auto border-t border-white/5 py-6 text-center text-xs text-ink-500">
-        House Finder · Phase 1 MVP (목업 데이터) · 실거래가 연동 예정
+        House Finder · Phase 1 · 국토부 실거래가 + 카카오 지도/POI 기반
       </footer>
     </main>
   );

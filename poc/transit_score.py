@@ -31,14 +31,25 @@ CATEGORY_URL = "https://dapi.kakao.com/v2/local/search/category.json"
 
 
 def geocode_dong(sigungu: str, umd: str, headers: dict, session: requests.Session):
-    """'시군구 동' → 대표 좌표 (x=lng, y=lat). 실패 시 None."""
-    query = f"{sigungu} {umd}".replace("서울 ", "서울특별시 ").replace("인천 ", "인천광역시 ")
-    r = session.get(KEYWORD_URL, headers=headers, params={"query": query, "size": 1}, timeout=15)
-    r.raise_for_status()
-    docs = r.json().get("documents", [])
-    if not docs:
-        return None
-    return float(docs[0]["x"]), float(docs[0]["y"])
+    """'시군구 동' → 대표 좌표 (x=lng, y=lat). 실패 시 None.
+
+    일반구가 있는 시(화성시 남양구 등)는 읍/면/리에서 '구+읍+리'가 겹쳐 검색이 실패하므로
+    구를 뺀 '시 + 동' 형태를 폴백으로 시도한다.
+    """
+    base = sigungu.replace("서울 ", "서울특별시 ").replace("인천 ", "인천광역시 ")
+    parts = base.split(" ")
+    si_only = parts[0] if len(parts) > 1 and parts[-1].endswith("구") else base
+    candidates = [f"{base} {umd}"]
+    if si_only != base:
+        candidates.append(f"{si_only} {umd}")  # 구 제거 폴백
+
+    for q in candidates:
+        r = session.get(KEYWORD_URL, headers=headers, params={"query": q, "size": 1}, timeout=15)
+        r.raise_for_status()
+        docs = r.json().get("documents", [])
+        if docs:
+            return float(docs[0]["x"]), float(docs[0]["y"])
+    return None
 
 
 def nearest_subway_m(x: float, y: float, headers: dict, session: requests.Session):

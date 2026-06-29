@@ -1,4 +1,4 @@
-import { AXIS_META, type Weights } from "@/lib/types";
+import { AXIS_KEYS, AXIS_META, type Weights } from "@/lib/types";
 import { type Ranked, formatEok, highlights } from "@/lib/scoring";
 import { ScoreRing } from "./ScoreRing";
 import { AxisBar } from "./AxisBar";
@@ -13,10 +13,20 @@ export function NeighborhoodCard({
   ranked,
   weights,
   index,
+  selected,
+  onSelect,
+  comparing,
+  compareDisabled,
+  onToggleCompare,
 }: {
   ranked: Ranked;
   weights: Weights;
   index: number;
+  selected?: boolean;
+  onSelect?: (id: string) => void;
+  comparing?: boolean;
+  compareDisabled?: boolean;
+  onToggleCompare?: (id: string) => void;
 }) {
   const { n, score, rank } = ranked;
   const { pros, cons } = highlights(n);
@@ -24,7 +34,11 @@ export function NeighborhoodCard({
 
   return (
     <article
-      className="glass float-in group relative overflow-hidden rounded-2xl p-5 transition-transform duration-200 hover:-translate-y-1"
+      id={`nb-${n.id}`}
+      onClick={() => onSelect?.(n.id)}
+      className={`glass float-in group relative cursor-pointer overflow-hidden rounded-2xl p-5 transition-transform duration-200 hover:-translate-y-1 ${
+        selected ? "ring-2 ring-brand-400" : ""
+      }`}
       style={{ animationDelay: `${Math.min(index, 12) * 35}ms` }}
     >
       {accent && (
@@ -47,20 +61,35 @@ export function NeighborhoodCard({
           <h3 className="mt-1 truncate text-xl font-bold text-white">
             {n.dong}
           </h3>
-          <div className="mt-1 flex items-baseline gap-1.5">
+          <div className="mt-1 flex flex-wrap items-baseline gap-1.5">
             <span className="text-lg font-semibold text-accent-400">
               {formatEok(n.price.median_total_manwon)}
             </span>
             <span className="text-[11px] text-ink-400">
               84㎡ · {n.price.n_deals}건
             </span>
+            {n.trend?.growth_3y != null && (
+              <span
+                className="rounded-full px-1.5 py-0.5 text-[10px] font-semibold tabular-nums"
+                style={{
+                  color: n.trend.growth_3y >= 0 ? "#34d8c4" : "#fb7185",
+                  background:
+                    n.trend.growth_3y >= 0
+                      ? "rgba(52,216,196,0.12)"
+                      : "rgba(251,113,133,0.12)",
+                }}
+                title="3년 상승률(㎡당 단가)"
+              >
+                {n.trend.growth_3y >= 0 ? "▲" : "▼"} {Math.abs(n.trend.growth_3y)}%
+              </span>
+            )}
           </div>
         </div>
         <ScoreRing score={score} />
       </div>
 
-      <div className="relative mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
-        {(["value", "transit", "infra"] as const).map((axis) => (
+      <div className="relative mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {AXIS_KEYS.map((axis) => (
           <AxisBar key={axis} axis={axis} n={n} weight={weights[axis]} />
         ))}
       </div>
@@ -86,6 +115,24 @@ export function NeighborhoodCard({
             </span>
           ))}
         </div>
+      )}
+
+      {onToggleCompare && (
+        <button
+          onClick={(e) => {
+            e.stopPropagation();
+            if (!comparing && compareDisabled) return;
+            onToggleCompare(n.id);
+          }}
+          disabled={!comparing && compareDisabled}
+          className={`relative mt-3 w-full rounded-lg py-1.5 text-xs font-medium transition ${
+            comparing
+              ? "bg-brand-500/20 text-brand-300 ring-1 ring-brand-500/40"
+              : "bg-ink-800 text-ink-300 hover:bg-ink-700 disabled:opacity-40"
+          }`}
+        >
+          {comparing ? "✓ 비교 담김" : "+ 비교 담기"}
+        </button>
       )}
     </article>
   );

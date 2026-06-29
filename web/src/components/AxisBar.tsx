@@ -4,13 +4,19 @@ import { scoreColor } from "@/lib/scoring";
 function rawLabel(axis: AxisKey, n: Neighborhood): string {
   const r = n.axes[axis].raw;
   if (axis === "value") {
-    const pyeong = Math.round((r.per_m2_manwon * 3.305785) / 100) / 10; // 평당(억)
+    const pyeong = Math.round((Number(r.per_m2_manwon) * 3.305785) / 100) / 10; // 평당(억)
     return `평당 ${pyeong}억`;
   }
   if (axis === "transit") {
-    return `역 ${r.nearest_subway_m}m · ${r.lines_within_1km}개 노선`;
+    const lines = Array.isArray(r.lines) ? (r.lines as string[]) : [];
+    const station = r.nearest_station ? `${r.nearest_station} ` : "역 ";
+    const lineLabel = lines.length ? ` · ${lines.join("·")}` : "";
+    return `${station}${r.nearest_subway_m}m${lineLabel}`;
   }
-  return `병원 ${r.hospital} · 카페 ${r.cafe} · 공원 ${r.park}`;
+  if (axis === "infra") {
+    return `병원 ${r.hospital} · 카페 ${r.cafe} · 공원 ${r.park}`;
+  }
+  return `학교 ${r.school} · 학원 ${r.academy}`;
 }
 
 export function AxisBar({
@@ -22,6 +28,7 @@ export function AxisBar({
   n: Neighborhood;
   weight: number;
 }) {
+  if (!n.axes[axis]) return null; // 축 데이터 없으면 표시 안 함
   const p = n.axes[axis].percentile;
   const meta = AXIS_META[axis];
   const color = scoreColor(p);

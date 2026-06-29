@@ -1,9 +1,11 @@
 """0-B. 국토부 아파트 매매 실거래가 수집.
 
-공공데이터포털 'RTMSDataSvcAptTradeDev' (아파트 매매 실거래가 상세자료) 호출 →
+공공데이터포털 'RTMSDataSvcAptTrade' (아파트 매매 실거래가 자료) 호출 →
 수도권 전역 × 최근 N개월 → 정규화된 CSV 저장.
 
 조회 단위는 시군구(LAWD_CD 5자리) + 계약년월(DEAL_YMD YYYYMM).
+필터에 쓰는 해제여부(cdealType)·거래유형(dealingGbn) 필드가 기본자료에 모두 포함되어
+상세(...Dev) 자료의 별도 활용신청 없이 이 엔드포인트만으로 충분하다.
 """
 from __future__ import annotations
 
@@ -27,7 +29,7 @@ except ImportError:  # tqdm 없으면 그냥 통과
 
 import region_codes
 
-API_URL = "https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"
+API_URL = "https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade"
 DATA_DIR = Path(__file__).parent / "data"
 
 # 응답 XML 태그 후보 (Dev 엔드포인트는 영문, 구버전은 한글) → 표준 컬럼

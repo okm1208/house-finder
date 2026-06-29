@@ -1,13 +1,16 @@
-import type { AxisKey, Neighborhood, Weights } from "./types";
+import { AXIS_KEYS, type AxisKey, type Neighborhood, type Weights } from "./types";
 
 // 가중 종합점수: 사용자의 가중치로 축 백분위를 가중평균(0~100).
 export function compositeScore(n: Neighborhood, w: Weights): number {
-  const total = w.value + w.transit + w.infra;
+  let total = 0;
+  let s = 0;
+  for (const k of AXIS_KEYS) {
+    const wk = w[k] ?? 0;
+    const pct = n.axes[k]?.percentile ?? 0;
+    total += wk;
+    s += pct * wk;
+  }
   if (total === 0) return 0;
-  const s =
-    n.axes.value.percentile * w.value +
-    n.axes.transit.percentile * w.transit +
-    n.axes.infra.percentile * w.infra;
   return Math.round((s / total) * 10) / 10;
 }
 
@@ -22,11 +25,13 @@ export function highlights(n: Neighborhood): {
   pros: Highlight[];
   cons: Highlight[];
 } {
-  const axes: AxisKey[] = ["value", "transit", "infra"];
+  const axes: AxisKey[] = AXIS_KEYS;
   const pros: Highlight[] = [];
   const cons: Highlight[] = [];
   for (const axis of axes) {
-    const p = n.axes[axis].percentile;
+    const ax = n.axes[axis];
+    if (!ax) continue;
+    const p = ax.percentile;
     if (p >= 70) pros.push({ axis, percentile: p, kind: "pro" });
     else if (p <= 30) cons.push({ axis, percentile: p, kind: "con" });
   }
@@ -41,16 +46,33 @@ export interface Ranked {
   rank: number;
 }
 
-// 예산(만원) 필터 + 가중 종합점수로 정렬 + 순위 부여.
+export interface RankFilters {
+  budgetMin: number; // 만원
+  budgetMax: number; // 만원
+  sidos?: string[]; // 선택된 시도(빈 배열/undefined = 전체)
+  sigungu?: string[]; // 선택된 시군구(빈 배열/undefined = 전체)
+}
+
+// 예산·지역 필터 + (가성비·교통·인프라) 가중 종합점수로 정렬.
 export function rankNeighborhoods(
   list: Neighborhood[],
-  budgetManwon: number,
   w: Weights,
+  f: RankFilters,
 ): Ranked[] {
   return list
-    .filter((n) => n.price.median_total_manwon <= budgetManwon)
+    .filter(
+      (n) =>
+        n.price.median_total_manwon >= f.budgetMin &&
+        n.price.median_total_manwon <= f.budgetMax &&
+        (!f.sidos?.length || f.sidos.includes(n.sido)) &&
+        (!f.sigungu?.length || f.sigungu.includes(n.sigungu)),
+    )
     .map((n) => ({ n, score: compositeScore(n, w) }))
-    .sort((a, b) => b.score - a.score || a.n.price.median_total_manwon - b.n.price.median_total_manwon)
+    .sort(
+      (a, b) =>
+        b.score - a.score ||
+        a.n.price.median_total_manwon - b.n.price.median_total_manwon,
+    )
     .map((r, i) => ({ ...r, rank: i + 1 }));
 }
 
